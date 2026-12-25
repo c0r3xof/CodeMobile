@@ -1,5 +1,7 @@
 # CodeMobile
 
+App Android simples para jogar [codenames.game](https://codenames.game/) com os amigos.
+
 > Projeto pessoal e **não oficial**, sem vínculo com os criadores do Codenames. O jogo, o nome e o site pertencem aos respectivos donos.
 
 ## O que ele faz
@@ -13,18 +15,26 @@
 
 1. Abra a página **Releases** deste repositório.
 2. Baixe o arquivo `CodeMobile.apk`.
-3. Abra o arquivo no celular e, se pedir, permita **instalar apps desconhecidos**. Caso tenha dificuldades 
-O caminho mais rápido para encontrar a opção é usar a barra de pesquisa (lupa) dentro do app Configurações do seu celular e digitar "Instalar apps desconhecidos" ou "Fontes desconhecidas".
-Se preferir navegar manualmente pelos menus, a localização exata varia conforme a fabricante:
-• Samsung Galaxy: Configurações > Segurança e privacidade > Mais configurações de segurança > Instalar apps desconhecidos (ou Configurações > Aplicativos > ⋮ (três pontinhos) > Acesso especial > Instalar apps desconhecidos).
-• Motorola / Android Puro: Configurações > Apps > Acesso especial do app > Instalar apps desconhecidos.
-• Xiaomi / Redmi / POCO: Configurações > Proteção de privacidade > Permissões especiais > Instalar apps desconhecidos.
-• Realme / OPPO: Configurações > Segurança e privacidade > Mais configurações de segurança e privacidade > Instalação de fontes externas.
-
-4. O Play Protect pode mostrar um aviso, porque o app não vem da Play Store.
-5. Caso apareça clique em mais detalhes , instalar sem analise.
+3. Abra o arquivo no celular e, se pedir, permita **instalar apps desconhecidos**.
+4. O **Play Protect** pode mostrar um aviso, porque o app não vem da Play Store. Se baixou o APK deste repositório e confia em quem enviou, toque em **Mais detalhes** e depois em **Instalar sem verificar** (ou **Instalar mesmo assim**).
 
 Funciona apenas em **Android** e precisa de internet.
+
+### Não achou a opção de instalar apps desconhecidos?
+
+O jeito mais rápido é abrir as **Configurações** e pesquisar (ícone de lupa) por **"Instalar apps desconhecidos"** ou **"Fontes desconhecidas"**.
+
+Se preferir ir pelos menus, o caminho varia conforme o aparelho e a versão do Android:
+
+| Celular | Caminho em Configurações |
+|---|---|
+| Samsung Galaxy | Segurança e privacidade > Mais configurações de segurança > Instalar apps desconhecidos |
+| Samsung (alternativa) | Aplicativos > ⋮ > Acesso especial > Instalar apps desconhecidos |
+| Motorola / Android puro | Apps > Acesso especial do app > Instalar apps desconhecidos |
+| Xiaomi / Redmi / POCO | Proteção de privacidade > Permissões especiais > Instalar apps desconhecidos |
+| Realme / OPPO | Segurança e privacidade > Mais configurações de segurança e privacidade > Instalação de fontes externas |
+
+Depois, ative a permissão para o app que você usou para abrir o APK (navegador, WhatsApp ou Arquivos).
 
 ## Como jogar
 

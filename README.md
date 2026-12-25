@@ -1,9 +1,5 @@
 # CodeMobile
 
-# CodeMobile
-
-App Android simples para jogar [codenames.game](https://codenames.game/) com os amigos.
-
 > Projeto pessoal e **não oficial**, sem vínculo com os criadores do Codenames. O jogo, o nome e o site pertencem aos respectivos donos.
 
 ## O que ele faz

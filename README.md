@@ -1,7 +1,5 @@
 # CodeMobile
 
-App Android simples para jogar [codenames.game](https://codenames.game/) com os amigos.
-
 > Projeto pessoal e **não oficial**, sem vínculo com os criadores do Codenames. O jogo, o nome e o site pertencem aos respectivos donos.
 
 ## O que ele faz
@@ -16,7 +14,7 @@ App Android simples para jogar [codenames.game](https://codenames.game/) com os 
 1. Abra a página **Releases** deste repositório.
 2. Baixe o arquivo `CodeMobile.apk`.
 3. Abra o arquivo no celular e, se pedir, permita **instalar apps desconhecidos**.
-4. O **Play Protect** pode mostrar um aviso, porque o app não vem da Play Store. Se baixou o APK deste repositório e confia em quem enviou, toque em **Mais detalhes** e depois em **Instalar sem verificar** (ou **Instalar mesmo assim**).
+4. O **Play Protect** pode mostrar um aviso, porque o app não vem da Play Store. Toque em **Mais detalhes** e depois em **Instalar sem verificar** (ou **Instalar mesmo assim**).
 
 Funciona apenas em **Android** e precisa de internet.
 

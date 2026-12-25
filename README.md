@@ -13,8 +13,16 @@
 
 1. Abra a página **Releases** deste repositório.
 2. Baixe o arquivo `CodeMobile.apk`.
-3. Abra o arquivo no celular e, se pedir, permita **instalar apps desconhecidos**.
+3. Abra o arquivo no celular e, se pedir, permita **instalar apps desconhecidos**. Caso tenha dificuldades 
+O caminho mais rápido para encontrar a opção é usar a barra de pesquisa (lupa) dentro do app Configurações do seu celular e digitar "Instalar apps desconhecidos" ou "Fontes desconhecidas".
+Se preferir navegar manualmente pelos menus, a localização exata varia conforme a fabricante:
+• Samsung Galaxy: Configurações > Segurança e privacidade > Mais configurações de segurança > Instalar apps desconhecidos (ou Configurações > Aplicativos > ⋮ (três pontinhos) > Acesso especial > Instalar apps desconhecidos).
+• Motorola / Android Puro: Configurações > Apps > Acesso especial do app > Instalar apps desconhecidos.
+• Xiaomi / Redmi / POCO: Configurações > Proteção de privacidade > Permissões especiais > Instalar apps desconhecidos.
+• Realme / OPPO: Configurações > Segurança e privacidade > Mais configurações de segurança e privacidade > Instalação de fontes externas.
+
 4. O Play Protect pode mostrar um aviso, porque o app não vem da Play Store.
+5. Caso apareça clique em mais detalhes , instalar sem analise.
 
 Funciona apenas em **Android** e precisa de internet.
 
